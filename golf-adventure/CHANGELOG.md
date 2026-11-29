@@ -1,5 +1,13 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.11.0 – 29.11.2026
+- 3D-Grashalme im Rough rund um den Ball, die sich im Wind wiegen (Qualität mittel/hoch)
+- Laub- und Nadelbäume nach der Kronenfarbe im Luftbild; mehr Einzelbäume auf dem Platz erkannt
+- Schilf und feuchter Uferstreifen an Bächen und Teichen; Teich bei Loch 13 nach Luftbild
+- Ballspur als gut sichtbares Band mit weichem Auslauf
+- Gelände läuft am Rand weich in die Landschaft aus (keine Kanten mehr), auch auf dem Testgelände
+- Handy: weniger Dreiecke bei Laubbäumen, Bäume nur abseits der Bahnen ausgedünnt
+
 ## 0.10.4 – 19.11.2026
 - Licht und Schatten: warme Nachmittagssonne aus Südwesten mit längeren, weichen Baumschatten; Sonne am Himmel passt zum Licht
 - Schatten schärfer und weiter sichtbar (hohe Qualität), folgen dem Blick ohne Flimmern; Bäume verschatten sich gegenseitig
