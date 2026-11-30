@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.14.1 – 30.11.2026
+- Platzregel Stromleitung: Trifft der Ball einen Mast oder ein Seil, zählt der Schlag nicht und wird straflos von derselben Stelle wiederholt
+- Loch 18: Fairway nach neuem Luftbild nachgezeichnet (schmaler, beide Bunker mittig)
+
 ## 0.14.0 – 30.11.2026
 - Fairways an Loch 4, 5, 6, 8, 9, 17 und 18 nach besseren Luftbildern neu nachgezeichnet (z. B. Loch 18 deutlich breiter, Loch 4 länger)
 - Stromleitung quer über den Platz: 110-kV-Gittermasten mit durchhängenden Seilen (u. a. der Mast an Loch 4), dazu 20-kV-Holzmastleitungen am Rand
