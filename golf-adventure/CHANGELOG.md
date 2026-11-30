@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.16.2 – 30.11.2026
+- Reitstall: großer Stall mit Holzverschalung, Stallfenstern, Toren, Satteldach und Solarpaneelen; Reitplatz passt zwischen Stall und Straße
+
 ## 0.16.1 – 30.11.2026
 - Reitstall: Reitplatz ragt nicht mehr über die Straße, Koppeln mit mehr Abstand zum Fairway von Loch 5
 
