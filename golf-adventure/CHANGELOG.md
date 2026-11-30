@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.14.0 – 30.11.2026
+- Fairways an Loch 4, 5, 6, 8, 9, 17 und 18 nach besseren Luftbildern neu nachgezeichnet (z. B. Loch 18 deutlich breiter, Loch 4 länger)
+- Stromleitung quer über den Platz: 110-kV-Gittermasten mit durchhängenden Seilen (u. a. der Mast an Loch 4), dazu 20-kV-Holzmastleitungen am Rand
+
 ## 0.13.1 – 30.11.2026
 - Inselgrün an Loch 8 nach dem Luftbild neu gebaut: große Insel mit Grün und zwei Bunkern, Wasserring mit Damm und Holzsteg
 - Teiche und Bäche: natürlicheres, dunkleres Wasser mit kleinen Wellen, in denen die Sonne glitzert; kein brauner Rand mehr am Ufer
