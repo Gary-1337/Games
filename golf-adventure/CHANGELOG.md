@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.15.8 – 30.11.2026
+- Der Ball fällt sichtbar ins Loch, statt obendrauf liegen zu bleiben
+
 ## 0.15.7 – 30.11.2026
 - Putten: Die Linien der letzten Schläge sind beim Zielen mit dem Putter deutlich durchsichtiger – Putt-Linie und Gefällepfeile bleiben gut lesbar
 
