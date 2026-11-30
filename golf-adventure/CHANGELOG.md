@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.15.2 – 30.11.2026
+- Inselgrün an Loch 8 nach neuem Luftbild: Brücke nach Süden über das Wasser (statt Damm), Steg nach Osten neu ausgerichtet; Fairway Loch 8 nachgezeichnet
+- Schilf: dichter Schilfgürtel mit Rohrkolben am Teich um das Inselgrün und Schilfinseln im Wasser, lockerer Schilf an den anderen Teichen
+
 ## 0.15.1 – 30.11.2026
 - Loch 9: Fairway nach neuem Luftbild nachgezeichnet
 - Golfer überarbeitet: Knie und Ellbogen, Gürtel, Handschuh, Schuhe mit Sohle, Schlägerkopf passend zum Schläger; oben im Rückschwung zeigt der Schläger zum Ziel
