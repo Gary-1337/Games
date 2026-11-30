@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.15.9 – 30.11.2026
+- Droppen nach Wasser: Der Ball wird so gedroppt, dass rundherum mindestens 2 m trockener Boden ist – der Golfer steht nicht mehr im Teich
+- Handy hochkant: Die Schlagdaten verdecken beim Zielen nicht mehr die Schlagleiste
+
 ## 0.15.8 – 30.11.2026
 - Der Ball fällt sichtbar ins Loch, statt obendrauf liegen zu bleiben
 
