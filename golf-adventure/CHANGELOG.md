@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.15.1 – 30.11.2026
+- Loch 9: Fairway nach neuem Luftbild nachgezeichnet
+- Golfer überarbeitet: Knie und Ellbogen, Gürtel, Handschuh, Schuhe mit Sohle, Schlägerkopf passend zum Schläger; oben im Rückschwung zeigt der Schläger zum Ziel
+
 ## 0.15.0 – 30.11.2026
 - Loch 5: Fairway nach neuem Luftbild nachgezeichnet; Loch 18 passt jetzt zum Foto
 - Kleiner Teich rechts vor dem Grün von Loch 18
