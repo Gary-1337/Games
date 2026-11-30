@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.16.0 – 30.11.2026
+- Reitstall neben Loch 5: Reitplatz mit weißem Zaun, Longierzirkel, Koppeln mit Holzzäunen, Hof, Weide und Pferde; die große Halle hat jetzt ihr Solardach
+- Loch 16: Fairway nach Luftbild verlängert, reicht jetzt bis vor das Grün
+
 ## 0.15.10 – 30.11.2026
 - Loch 12: Fairway nach Luftbild nachgezeichnet – oben durch eine Rough-Insel geteilt
 
