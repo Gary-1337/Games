@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.15.10 – 30.11.2026
+- Loch 12: Fairway nach Luftbild nachgezeichnet – oben durch eine Rough-Insel geteilt
+
 ## 0.15.9 – 30.11.2026
 - Droppen nach Wasser: Der Ball wird so gedroppt, dass rundherum mindestens 2 m trockener Boden ist – der Golfer steht nicht mehr im Teich
 - Handy hochkant: Die Schlagdaten verdecken beim Zielen nicht mehr die Schlagleiste
