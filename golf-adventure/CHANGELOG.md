@@ -1,5 +1,12 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.12.0 – 30.11.2026
+- Hook und Slice bleiben auch nach Überschwung und verpasster Zone Vorwärtsschläge (vorher konnte der Ball nach hinten kurven)
+- Clubhaus, Halfway-Haus und die Häuser rund um den Platz (z. B. neben Loch 2) nach den OpenStreetMap-Grundrissen; Bälle prallen von Wänden ab und rollen von Dächern
+- Rundflug im Pausemenü: frei über den Platz fliegen und alles ansehen (Tastatur/Maus, Touch, Gamepad)
+- Grashalme am PC (Qualität hoch) bis ca. 80 m rund um den Ball, weich auslaufend
+- Höhen geprüft: Abschläge eben, zu steile Grüns sanfter geneigt, Fahnen auf flachen Stellen (bis zu 3 je Grün)
+
 ## 0.11.0 – 29.11.2026
 - 3D-Grashalme im Rough rund um den Ball, die sich im Wind wiegen (Qualität mittel/hoch)
 - Laub- und Nadelbäume nach der Kronenfarbe im Luftbild; mehr Einzelbäume auf dem Platz erkannt
