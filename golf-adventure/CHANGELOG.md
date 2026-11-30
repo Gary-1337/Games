@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.13.1 – 30.11.2026
+- Inselgrün an Loch 8 nach dem Luftbild neu gebaut: große Insel mit Grün und zwei Bunkern, Wasserring mit Damm und Holzsteg
+- Teiche und Bäche: natürlicheres, dunkleres Wasser mit kleinen Wellen, in denen die Sonne glitzert; kein brauner Rand mehr am Ufer
+
 ## 0.13.0 – 30.11.2026
 - Golfer am Ball: holt mit der Schlagleiste aus, schwingt durch den Ball und bleibt im Finish stehen (auch beim Putten und im Replay)
 - Rundflug: Gelände überall scharf (wird rund um die Kamera nachgeladen), nicht nur am aktuellen Loch
