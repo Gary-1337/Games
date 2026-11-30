@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.15.3 – 30.11.2026
+- Inselgrün Loch 8: Fairway auf der Insel unterhalb des Grüns
+
 ## 0.15.2 – 30.11.2026
 - Inselgrün an Loch 8 nach neuem Luftbild: Brücke nach Süden über das Wasser (statt Damm), Steg nach Osten neu ausgerichtet; Fairway Loch 8 nachgezeichnet
 - Schilf: dichter Schilfgürtel mit Rohrkolben am Teich um das Inselgrün und Schilfinseln im Wasser, lockerer Schilf an den anderen Teichen
