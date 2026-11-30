@@ -1,5 +1,10 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.15.0 – 30.11.2026
+- Loch 5: Fairway nach neuem Luftbild nachgezeichnet; Loch 18 passt jetzt zum Foto
+- Kleiner Teich rechts vor dem Grün von Loch 18
+- Straßen (mit Mittellinie auf den Hauptstraßen) und Parkplätze rund um den Platz, u. a. die Unterlatschach und der Parkplatz beim Clubhaus
+
 ## 0.14.1 – 30.11.2026
 - Platzregel Stromleitung: Trifft der Ball einen Mast oder ein Seil, zählt der Schlag nicht und wird straflos von derselben Stelle wiederholt
 - Loch 18: Fairway nach neuem Luftbild nachgezeichnet (schmaler, beide Bunker mittig)
