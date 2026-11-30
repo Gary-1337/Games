@@ -1,5 +1,10 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.13.0 – 30.11.2026
+- Golfer am Ball: holt mit der Schlagleiste aus, schwingt durch den Ball und bleibt im Finish stehen (auch beim Putten und im Replay)
+- Rundflug: Gelände überall scharf (wird rund um die Kamera nachgeladen), nicht nur am aktuellen Loch
+- Bunker nach dem Luftbild geprüft: fehlender Fairwaybunker an Loch 4 und Bunker am Übungsgelände ergänzt, ein versetzter Bunker korrigiert; alle Bunker liegen jetzt sichtbar tiefer als das Umfeld
+
 ## 0.12.0 – 30.11.2026
 - Hook und Slice bleiben auch nach Überschwung und verpasster Zone Vorwärtsschläge (vorher konnte der Ball nach hinten kurven)
 - Clubhaus, Halfway-Haus und die Häuser rund um den Platz (z. B. neben Loch 2) nach den OpenStreetMap-Grundrissen; Bälle prallen von Wänden ab und rollen von Dächern
