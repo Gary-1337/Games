@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.15.5 – 30.11.2026
+- Loch 7: Fairway vor dem Grün ergänzt
+
 ## 0.15.4 – 30.11.2026
 - Schlagleiste: Nach dem ersten Klick pendelt der Zeiger hin und her, bis du die Kraft festlegst – kein automatischer Überschwung mehr
 - Loch 6: Fairway nach neuem Luftbild nachgezeichnet
