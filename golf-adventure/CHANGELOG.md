@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.15.6 – 30.11.2026
+- Schlägervorschlag: Driver nur noch vom Abschlag, sonst höchstens ein Holz
+- Golfer mit kürzerem Hals
+
 ## 0.15.5 – 30.11.2026
 - Loch 7: Fairway vor dem Grün ergänzt
 
