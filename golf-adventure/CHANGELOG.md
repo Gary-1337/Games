@@ -1,5 +1,12 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.17.0 – 01.12.2026
+- Landekamera: Ansicht-Taste (V, ◉ oder Y) während des Flugs schaltet auf eine Kamera an der Landezone
+- Brücken sind bespielbar: Der Ball liegt auf dem Steg statt im Wasser
+- Neue Schlagart Chip (Bump & Run) für kurz neben dem Grün
+- Tageszeit (Morgen, Nachmittag, Abend) und Wetter (sonnig, bewölkt) in den Optionen
+- Loch 17: Fairway nach neuem Luftbild
+
 ## 0.16.2 – 30.11.2026
 - Reitstall: großer Stall mit Holzverschalung, Stallfenstern, Toren, Satteldach und Solarpaneelen; Reitplatz passt zwischen Stall und Straße
 
