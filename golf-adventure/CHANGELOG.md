@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.15.7 – 30.11.2026
+- Putten: Die Linien der letzten Schläge sind beim Zielen mit dem Putter deutlich durchsichtiger – Putt-Linie und Gefällepfeile bleiben gut lesbar
+
 ## 0.15.6 – 30.11.2026
 - Schlägervorschlag: Driver nur noch vom Abschlag, sonst höchstens ein Holz
 - Golfer mit kürzerem Hals
