@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.18.2 – 01.12.2026
+- Putten: Der Ball zittert beim Rollen über das Grün nicht mehr
+
 ## 0.18.1 – 01.12.2026
 - Abschläge: Abschlagmarken in den Abschlagfarben, daneben Findling mit Lochschild „Tee N“, Infotafel, Ballwascher, Mistkübel, Bank und Bäumchen auf einem Kiesrund
 
