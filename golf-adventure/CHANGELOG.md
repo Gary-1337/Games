@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.23.0 – 01.12.2026
+- Lochrückblick: Am Ende jedes Lochs zeigt die Karte alle Schläge als nummerierte Linien, daneben Schläger, Weite und Lage; weiter per Klick oder nach 14 Sekunden (abschaltbar in den Optionen)
+
 ## 0.22.0 – 01.12.2026
 - Höchstwert je Loch (Optionen, Standard Triple-Bogey): Wer ihn erreicht, nimmt den Ball automatisch auf; auf der Scorekarte mit ° markiert. Im Pausemenü lässt sich der Ball auch vorher aufnehmen
 - Scorekarte jederzeit einblenden: Taste C oder Lochanzeige oben links antippen
