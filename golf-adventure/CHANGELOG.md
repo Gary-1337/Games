@@ -1,5 +1,10 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.18.0 – 01.12.2026
+- Clubhaus: helle Fassade und Terrasse mit Tischen und Sonnenschirmen; Autos auf den Parkplätzen
+- Mehr Leben: andere Flights mit Golfcart auf mehreren Löchern, Vogelschwärme über dem Platz
+- Handy: Reitstall und andere Flights werden bei mittlerer/niedriger Qualität nur in der Nähe gezeichnet
+
 ## 0.17.0 – 01.12.2026
 - Landekamera: Ansicht-Taste (V, ◉ oder Y) während des Flugs schaltet auf eine Kamera an der Landezone
 - Brücken sind bespielbar: Der Ball liegt auf dem Steg statt im Wasser
