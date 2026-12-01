@@ -1,5 +1,13 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.19.1 – 01.12.2026
+- Leistung: Bäume, Schilf und Gras werden nur noch gezeichnet, wo die Kamera hinschaut; ferne Bäume als einfachere Modelle, fernes Schilf ausgeblendet – pro Bild nur noch rund ein Drittel der Dreiecke
+- Gras wird bei weit entfernter Kamera ausgedünnt
+
+## 0.19.0 – 01.12.2026
+- Wind sichtbar: Bäume und Schilf wiegen sich im Wind, die Fahne hängt bei Flaute schlaff und flattert bei Sturm straff, Böen sieht man an Fahne, Bäumen und Gras
+- Ab etwa 10 km/h wehen Blätter über den Platz
+
 ## 0.18.2 – 01.12.2026
 - Putten: Der Ball zittert beim Rollen über das Grün nicht mehr
 
