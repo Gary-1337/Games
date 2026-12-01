@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.21.0 – 01.12.2026
+- Entfernungsmesser: Taste E, Touch-Knopf 📏 oder Steuerkreuz ↓ – zeigt für jeden Punkt im Bild Distanz, Höhenunterschied, „spielt sich wie“, Untergrund, Rest zur Fahne und den passenden Schläger; Klick bzw. Antippen zielt dorthin
+
 ## 0.20.0 – 01.12.2026
 - Grafik „Automatisch“: Das Spiel misst die Bildrate und senkt bei Ruckeln die Grafikstufe, läuft es lange flüssig, wieder hinauf; die gefundene Stufe wird gemerkt
 - Zwei neue Zwischenstufen „Hoch (reduziert)“ und „Mittel (reduziert)“; die Optionen zeigen, welche Stufe gerade gilt
