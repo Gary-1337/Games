@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.18.1 – 01.12.2026
+- Abschläge: Abschlagmarken in den Abschlagfarben, daneben Findling mit Lochschild „Tee N“, Infotafel, Ballwascher, Mistkübel, Bank und Bäumchen auf einem Kiesrund
+
 ## 0.18.0 – 01.12.2026
 - Clubhaus: helle Fassade und Terrasse mit Tischen und Sonnenschirmen; Autos auf den Parkplätzen
 - Mehr Leben: andere Flights mit Golfcart auf mehreren Löchern, Vogelschwärme über dem Platz
