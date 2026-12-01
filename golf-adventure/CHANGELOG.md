@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.22.0 – 01.12.2026
+- Höchstwert je Loch (Optionen, Standard Triple-Bogey): Wer ihn erreicht, nimmt den Ball automatisch auf; auf der Scorekarte mit ° markiert. Im Pausemenü lässt sich der Ball auch vorher aufnehmen
+- Scorekarte jederzeit einblenden: Taste C oder Lochanzeige oben links antippen
+
 ## 0.21.0 – 01.12.2026
 - Entfernungsmesser: Taste E, Touch-Knopf 📏 oder Steuerkreuz ↓ – zeigt für jeden Punkt im Bild Distanz, Höhenunterschied, „spielt sich wie“, Untergrund, Rest zur Fahne und den passenden Schläger; Klick bzw. Antippen zielt dorthin
 
