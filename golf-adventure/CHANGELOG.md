@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.20.0 – 01.12.2026
+- Grafik „Automatisch“: Das Spiel misst die Bildrate und senkt bei Ruckeln die Grafikstufe, läuft es lange flüssig, wieder hinauf; die gefundene Stufe wird gemerkt
+- Zwei neue Zwischenstufen „Hoch (reduziert)“ und „Mittel (reduziert)“; die Optionen zeigen, welche Stufe gerade gilt
+
 ## 0.19.1 – 01.12.2026
 - Leistung: Bäume, Schilf und Gras werden nur noch gezeichnet, wo die Kamera hinschaut; ferne Bäume als einfachere Modelle, fernes Schilf ausgeblendet – pro Bild nur noch rund ein Drittel der Dreiecke
 - Gras wird bei weit entfernter Kamera ausgedünnt
