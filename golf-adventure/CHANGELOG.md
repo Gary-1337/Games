@@ -1,5 +1,17 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.26.0 – 02.12.2026
+- Regenwetter (Optionen): Regentropfen, Dunst und Regenrauschen; nasser Platz – Grüns langsamer, weniger Absprung und Ausrollen
+- Wasser spiegelt den Himmel, Uferwellen an den Teichen, Regenkringel; Spritzer und Ringwelle, wenn ein Ball hineinfällt
+- Spuren am Platz: Divots bei Eisen- und Wedgeschlägen, Pitchmarken auf dem Grün
+- Golfer: Aussehen wählbar (Hemd, Hose, Kappe, Hautton), Probeschwung vor dem Schlag, Gewichtsverlagerung, holt den Ball aus dem Loch
+
+## 0.25.0 – 02.12.2026
+- „Wusch“-Geräusch beim vollen Schwung (Driver, Hölzer, Eisen), am lautesten im Treffmoment – nicht bei Chips und Putts
+
+## 0.24.2 – 02.12.2026
+- Golfer: Die Kappe ragt nicht mehr durch den Kopf
+
 ## 0.24.1 – 02.12.2026
 - Golfer: natürlichere Proportionen und Ansprechhaltung – Gesäß hinter den Fersen, Knie leicht gebeugt, Rücken gerade vorgeneigt, Arme hängen locker; Ballabstand passt zur Schlägerlänge, beim Putten näher am Körper
 
