@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.24.0 – 02.12.2026
+- Eigene Schlägerweiten: Volle Schläge werden gemessen (Wind und Höhe herausgerechnet); ab 5 Schlägen je Schläger zeigen Schlägerliste und Anzeige deine Weite, und der Schlägervorschlag rechnet damit. Übersicht und Zurücksetzen in der Statistik, abschaltbar in den Optionen
+
 ## 0.23.0 – 01.12.2026
 - Lochrückblick: Am Ende jedes Lochs zeigt die Karte alle Schläge als nummerierte Linien, daneben Schläger, Weite und Lage; weiter per Klick oder nach 14 Sekunden (abschaltbar in den Optionen)
 
