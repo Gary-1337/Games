@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.24.1 – 02.12.2026
+- Golfer: natürlichere Proportionen und Ansprechhaltung – Gesäß hinter den Fersen, Knie leicht gebeugt, Rücken gerade vorgeneigt, Arme hängen locker; Ballabstand passt zur Schlägerlänge, beim Putten näher am Körper
+
 ## 0.24.0 – 02.12.2026
 - Eigene Schlägerweiten: Volle Schläge werden gemessen (Wind und Höhe herausgerechnet); ab 5 Schlägen je Schläger zeigen Schlägerliste und Anzeige deine Weite, und der Schlägervorschlag rechnet damit. Übersicht und Zurücksetzen in der Statistik, abschaltbar in den Optionen
 
