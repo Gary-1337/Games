@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.27.0 – 03.12.2026
+- Loch 1, 2 und 13 nach Luftbildern überarbeitet: Fairways reichen jetzt wie in echt bis Richtung Abschlag (Loch 2 deutlich länger, Loch 13 an Teich vorbei), neuer schmaler Bunker an Loch 2, hinterer Abschlag von Loch 1 an der richtigen Stelle
+- Loch 12: Die Kerbe im Fairway neben der Rough-Insel ist weg
+
 ## 0.26.0 – 02.12.2026
 - Regenwetter (Optionen): Regentropfen, Dunst und Regenrauschen; nasser Platz – Grüns langsamer, weniger Absprung und Ausrollen
 - Wasser spiegelt den Himmel, Uferwellen an den Teichen, Regenkringel; Spritzer und Ringwelle, wenn ein Ball hineinfällt
