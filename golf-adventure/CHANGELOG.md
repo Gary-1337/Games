@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.28.1 – 04.12.2026
+- Loch 7: zwei weitere Abschläge nach dem Luftbild – Blau spielt jetzt ≈ 141 m, Rot/Orange ≈ 126 m (vorher alle vom selben Abschlag)
+- Grüns, Bunker und Abschläge von Loch 3, 7, 11, 14 und 15 mit dem amtlichen Orthofoto geprüft
+
 ## 0.28.0 – 03.12.2026
 - Putt-Vorschau: Das Spiel liest das Grün und zeigt mit einem Zielstab, wohin du zielen musst, dazu „Break … m links/rechts · Kraft ≈ … %“; Anfänger sehen auch die Laufbahn und den Breakpunkt
 - Die Länge der Putt-Leiste wird passend zur nötigen Kraft vorgeschlagen (bergauf länger)
