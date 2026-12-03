@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.28.0 – 03.12.2026
+- Putt-Vorschau: Das Spiel liest das Grün und zeigt mit einem Zielstab, wohin du zielen musst, dazu „Break … m links/rechts · Kraft ≈ … %“; Anfänger sehen auch die Laufbahn und den Breakpunkt
+- Die Länge der Putt-Leiste wird passend zur nötigen Kraft vorgeschlagen (bergauf länger)
+
 ## 0.27.0 – 03.12.2026
 - Loch 1, 2 und 13 nach Luftbildern überarbeitet: Fairways reichen jetzt wie in echt bis Richtung Abschlag (Loch 2 deutlich länger, Loch 13 an Teich vorbei), neuer schmaler Bunker an Loch 2, hinterer Abschlag von Loch 1 an der richtigen Stelle
 - Loch 12: Die Kerbe im Fairway neben der Rough-Insel ist weg
