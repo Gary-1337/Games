@@ -1,5 +1,10 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.29.0 – 04.12.2026
+- Neu im Titelmenü: Putting-Grün – Übungsgrün mit neun Löchern, Stufe, Buckel und Mulde
+- Stationen wechseln zwischen kurz, mittel und lang; nach dem Einlochen oder dem 3. Putt geht es weiter, R wiederholt die Station
+- Oben links: deine 1-Putts und der Schnitt an Putts je Station
+
 ## 0.28.1 – 04.12.2026
 - Loch 7: zwei weitere Abschläge nach dem Luftbild – Blau spielt jetzt ≈ 141 m, Rot/Orange ≈ 126 m (vorher alle vom selben Abschlag)
 - Grüns, Bunker und Abschläge von Loch 3, 7, 11, 14 und 15 mit dem amtlichen Orthofoto geprüft
