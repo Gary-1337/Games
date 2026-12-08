@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.36.0 – 08.12.2026
+- Driving Range: Herausforderung „Nächster zur Fahne“ (R oder Pausemenü) – 5 Bälle auf das angepeilte Zielgrün, bester Ball, Durchschnitt und Rekord je Grün
+
 ## 0.35.0 – 08.12.2026
 - Ball unspielbar (Regel 19): in der Runde mit U, ⛔ oder im Pausemenü – mit 1 Strafschlag seitlich (2 Schlägerlängen), zurück auf der Linie oder Schlag wiederholen; Abbrechen ohne Strafe
 - Ball auf dem Weg: straflose Erleichterung zum nächsten Punkt neben dem Weg, oder vom Weg spielen
