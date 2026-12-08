@@ -1,5 +1,11 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.30.0 – 08.12.2026
+- Neue Spielformen: Stableford (Punkte je Loch) und Lochspiel gegen Par, jeweils mit Spielvorgabe (Handicap 0–54, bei 9 Löchern die Hälfte)
+- Die Vorgabeschläge werden nach der Schwierigkeit der Löcher verteilt; die Scorekarte zeigt sie als • sowie Punkte bzw. gewonnen/geteilt/verloren
+- Stableford: Ball wird aufgenommen, sobald kein Punkt mehr möglich ist
+- Der Knopf im Titelmenü heißt jetzt „Runde spielen“
+
 ## 0.29.0 – 04.12.2026
 - Neu im Titelmenü: Putting-Grün – Übungsgrün mit neun Löchern, Stufe, Buckel und Mulde
 - Stationen wechseln zwischen kurz, mittel und lang; nach dem Einlochen oder dem 3. Putt geht es weiter, R wiederholt die Station
