@@ -1,5 +1,10 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.32.0 – 08.12.2026
+- Neuer Bunkerschlag „Explosion“: Im Grünbunker schlägt das Spiel Sand Wedge + Explosion vor; die Leiste gibt die Weite vor (6–40 m, mit Q weiterschalten)
+- Zu früh = zu viel Sand (zu kurz), zu spät = zu dünn (flach und weit übers Grün); Spiegelei rollt weit
+- Sandwolke, Sandklang und Schlagspur im Bunker
+
 ## 0.31.0 – 08.12.2026
 - Neue Option „Schwungmesser“: Leicht (Standard) – Marker 40 % langsamer, Treffzone 30 % breiter; Normal wie bisher; Schwer schneller und schmaler
 
