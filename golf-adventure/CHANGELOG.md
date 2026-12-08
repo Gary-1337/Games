@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.33.0 – 08.12.2026
+- Entfernungspfähle auf allen Par 4 und 5 am rechten Fairwayrand: rot 100 m, weiß 150 m, blau 200 m bis zur Grünmitte
+- Hilfe: neuer Abschnitt „Ausstattung“
+
 ## 0.32.0 – 08.12.2026
 - Neuer Bunkerschlag „Explosion“: Im Grünbunker schlägt das Spiel Sand Wedge + Explosion vor; die Leiste gibt die Weite vor (6–40 m, mit Q weiterschalten)
 - Zu früh = zu viel Sand (zu kurz), zu spät = zu dünn (flach und weit übers Grün); Spiegelei rollt weit
