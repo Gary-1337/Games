@@ -1,5 +1,10 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.35.0 – 08.12.2026
+- Ball unspielbar (Regel 19): in der Runde mit U, ⛔ oder im Pausemenü – mit 1 Strafschlag seitlich (2 Schlägerlängen), zurück auf der Linie oder Schlag wiederholen; Abbrechen ohne Strafe
+- Ball auf dem Weg: straflose Erleichterung zum nächsten Punkt neben dem Weg, oder vom Weg spielen
+- Statistik: geschätztes Handicap (ab 3 Runden, Näherung an das World Handicap System) mit Trend
+
 ## 0.34.0 – 08.12.2026
 - Schlagleiste zeigt bei Pitch, Chip, Punch und Flop die Weite: vor dem Schlag für 100 %, beim Schwung für die gewählte Kraft (Chip mit Rollen)
 
