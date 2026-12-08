@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.31.0 – 08.12.2026
+- Neue Option „Schwungmesser“: Leicht (Standard) – Marker 40 % langsamer, Treffzone 30 % breiter; Normal wie bisher; Schwer schneller und schmaler
+
 ## 0.30.0 – 08.12.2026
 - Neue Spielformen: Stableford (Punkte je Loch) und Lochspiel gegen Par, jeweils mit Spielvorgabe (Handicap 0–54, bei 9 Löchern die Hälfte)
 - Die Vorgabeschläge werden nach der Schwierigkeit der Löcher verteilt; die Scorekarte zeigt sie als • sowie Punkte bzw. gewonnen/geteilt/verloren
