@@ -1,5 +1,8 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.34.0 – 08.12.2026
+- Schlagleiste zeigt bei Pitch, Chip, Punch und Flop die Weite: vor dem Schlag für 100 %, beim Schwung für die gewählte Kraft (Chip mit Rollen)
+
 ## 0.33.0 – 08.12.2026
 - Entfernungspfähle auf allen Par 4 und 5 am rechten Fairwayrand: rot 100 m, weiß 150 m, blau 200 m bis zur Grünmitte
 - Hilfe: neuer Abschnitt „Ausstattung“
