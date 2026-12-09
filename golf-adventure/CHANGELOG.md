@@ -1,5 +1,9 @@
 # Golf Adventure – Versionsverlauf
 
+## 0.37.0 – 09.12.2026
+- Runde: „Nächster zur Fahne“ auf den Par 3 – bester Abschlag aufs Grün steht auf der Scorekarte und als Rekord in der Statistik
+- Neue Optionen Kamerahöhe (tief/normal/hoch) und Kameraabstand (nah/normal/weit)
+
 ## 0.36.0 – 08.12.2026
 - Driving Range: Herausforderung „Nächster zur Fahne“ (R oder Pausemenü) – 5 Bälle auf das angepeilte Zielgrün, bester Ball, Durchschnitt und Rekord je Grün
 
