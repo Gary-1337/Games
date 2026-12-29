@@ -1,5 +1,11 @@
 # Microgenesis – Versionsverlauf
 
+## 0.2.0 – 29.12.2026
+- Fischmodell mit mehr Einzelheiten; jede Ausbaustufe der fünf Körperteile verändert die Form deutlich
+- 17 Meeresgene in vier Spezialisierungen: Stoßjäger, Lauerjäger, Giftjäger und Rudelführer
+- Ruhigere Steuerung im Meer, Tempo einstellbar
+- Tab schließt den Skilltree wieder
+
 ## 0.1.0 – 29.12.2026
 - Erste veröffentlichte Version, noch in Entwicklung
 - Mikrobenphase: fressen, wachsen, Skilltree mit Synergien, Mutationen, Tag und Nacht
