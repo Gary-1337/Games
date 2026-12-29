@@ -11,7 +11,7 @@ Browserspiele, jeweils eine einzelne HTML-Datei ohne Build-Werkzeuge (außer Cla
 | `billard-8-ball/` | Billard 8-Ball – 3D-Pool-Billard | 1.0.2 |
 | `golf-adventure/` | Golf Adventure – realistisches Golf (Längsee Golf, 18 Löcher) | 0.37.0 |
 | `muenzrausch/` | Münzrausch – 3D-Münzschieber mit Upgrades und Prestige | 1.1.0 |
-| `microgenesis/` | Microgenesis – Evolutionsspiel vom Bakterium bis ins 3D-Riff (in Entwicklung) | 0.2.0 |
+| `microgenesis/` | Microgenesis – Evolutionsspiel vom Bakterium bis in die 3D-Tiefsee (in Entwicklung) | 0.3.0 |
 
 `index.html` im Hauptordner ist die Startseite mit Links zu allen Spielen.
 
